@@ -31,4 +31,4 @@ Set **Title** once. The page heading, sidebar and guide index use that field. St
 
 Run `npm run build` and publish the contents of `docs/.vuepress/dist/` at your domain root. Configure your host to build from your publishing branch after each push. Pages CMS commits the files to GitHub. Your host runs the build and deploys the result.
 
-[VuePress setup guide](https://pagescms.org/docs/integrations/vuepress/) · [Pages CMS configuration](https://pagescms.org/docs/configuration/)
+[VuePress setup guide](https://pagescms.org/docs/integrations/vuepress/) · [Pages CMS configuration](https://pagescms.org/docs/configuration/) · [MIT license](LICENSE)
