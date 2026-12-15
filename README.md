@@ -25,7 +25,7 @@ Open [localhost:8080](http://localhost:8080/). Pull the latest commit after savi
 - [`docs/guide/`](docs/guide/) contains the editable guides.
 - [`docs/.vuepress/public/images/`](docs/.vuepress/public/images/) stores images. Use the media library to upload a file and insert its public URL in the Markdown body.
 
-Edit `docs/guide/README.md` to change the index at `/guide/`. The sidebar in `docs/.vuepress/config.js` discovers other guide files during the build. Keep Vue components and custom containers in the Markdown source.
+Set **Title** once. The page heading, sidebar and guide index use that field. Start sections at `##`. The build discovers new guides by filename. The collection excludes `docs/guide/README.md` because the sidebar needs that index at `/guide/`. Keep Vue components and custom containers in the Markdown source.
 
 ## Build and deploy
 
