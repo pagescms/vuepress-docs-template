@@ -6,6 +6,7 @@ content:
     label: Guides
     type: collection
     path: docs/guide
+    exclude: [README.md]
     filename: '{primary}.md'
     fields:
       - { name: title, type: string, required: true }

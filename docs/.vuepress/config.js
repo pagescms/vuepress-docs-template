@@ -7,5 +7,15 @@ const guides = readdirSync('docs/guide')
 
 module.exports = {
   title: 'Field guide',
+  markdown: {
+    extendMarkdown(md) {
+      md.core.ruler.before('block', 'guide-title', state => {
+        const file = state.env.relativePath
+        if (file?.startsWith('guide/') && file !== 'guide/README.md') {
+          state.src = '<h1>{{ $frontmatter.title }}</h1>\n\n' + state.src
+        }
+      })
+    },
+  },
   themeConfig: { sidebar: ['/guide/', ...guides] },
 }

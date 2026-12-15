@@ -25,10 +25,10 @@ Open [localhost:8080](http://localhost:8080/). Pull the latest commit after savi
 - [`docs/guide/`](docs/guide/) contains the editable guides.
 - [`docs/.vuepress/public/images/`](docs/.vuepress/public/images/) stores images. Use the media library to upload a file and insert its public URL in the Markdown body.
 
-Edit `docs/guide/README.md` to change the index at `/guide/`. The sidebar in `docs/.vuepress/config.js` discovers other guide files during the build. Keep Vue components and custom containers in the Markdown source.
+Set **Title** once. The page heading, sidebar and guide index use that field. Start sections at `##`. The build discovers new guides by filename. The collection excludes `docs/guide/README.md` because the sidebar needs that index at `/guide/`. Keep Vue components and custom containers in the Markdown source.
 
 ## Build and deploy
 
 Run `npm run build` and publish the contents of `docs/.vuepress/dist/` at your domain root. Configure your host to build from your publishing branch after each push. Pages CMS commits the files to GitHub. Your host runs the build and deploys the result.
 
-[VuePress setup guide](https://pagescms.org/docs/integrations/vuepress/) · [Pages CMS configuration](https://pagescms.org/docs/configuration/)
+[VuePress setup guide](https://pagescms.org/docs/integrations/vuepress/) · [Pages CMS configuration](https://pagescms.org/docs/configuration/) · [MIT license](LICENSE)
